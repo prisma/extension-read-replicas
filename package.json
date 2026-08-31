@@ -44,7 +44,7 @@
   },
   "devDependencies": {
     "@prisma/adapter-pg": "^7.0.0",
-    "@prisma/client": "7.0.0",
+    "@prisma/client": "7.9.1",
     "@swc/core": "^1.3.73",
     "@swc/jest": "^0.2.27",
     "@types/debug": "^4.1.8",
@@ -64,7 +64,7 @@
     "lint-staged": "^13.2.3",
     "pg": "^8.16.3",
     "prettier": "^3.0.0",
-    "prisma": "7.0.0",
+    "prisma": "7.9.1",
     "tsup": "^7.2.0",
     "typescript": "^5.1.6"
   },
